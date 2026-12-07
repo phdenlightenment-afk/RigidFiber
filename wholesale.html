@@ -454,21 +454,21 @@
       </span>
     </a>
     <div class="nav-links">
-      <a href="https://rigidfiber.com/collections/all">Shop <span class="caret">▾</span></a>
+      <a href="https://shop.rigidfiber.com/collections/all">Shop <span class="caret">▾</span></a>
       <a href="our-story.html">Our Story</a>
       <a href="who-we-serve.html">Who We Serve <span class="caret">▾</span></a>
       <a href="wholesale.html" style="color:var(--espresso);border-bottom:1px solid var(--gold);">Wholesale</a>
       <a href="sustainability.html">Sustainability</a>
-      <a href="https://rigidfiber.com/pages/contact">Contact</a>
+      <a href="https://shop.rigidfiber.com/pages/contact">Contact</a>
     </div>
     <div class="nav-icons">
-      <a href="https://rigidfiber.com/search" aria-label="Search" style="display:flex;">
+      <a href="https://shop.rigidfiber.com/search" aria-label="Search" style="display:flex;">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
       </a>
-      <a href="https://rigidfiber.com/customer_authentication/redirect?locale=en&region_country=US" aria-label="Log in" style="display:flex;">
+      <a href="https://shop.rigidfiber.com/customer_authentication/redirect?locale=en&region_country=US" aria-label="Log in" style="display:flex;">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
       </a>
-      <a href="https://rigidfiber.com/cart" aria-label="Cart" class="cart-wrap" style="display:flex;">
+      <a href="https://shop.rigidfiber.com/cart" aria-label="Cart" class="cart-wrap" style="display:flex;">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 7h13l-1.5 9h-11z"/><path d="M6 7L5 3H2"/><circle cx="9.5" cy="20" r="1"/><circle cx="16.5" cy="20" r="1"/></svg>
         <span class="cart-count">0</span>
       </a>
@@ -523,7 +523,7 @@
         </div>
       </div>
       <div class="ws-serve-card fade-up">
-        <div class="ws-serve-photo" style="background-image:url('https://rigidfiber.com/cdn/shop/files/rigid-fiber-plain-white-paper-straws-in-jar-bulk-for-distributors.jpg?v=1717023276&width=500');"></div>
+        <div class="ws-serve-photo" style="background-image:url('https://shop.rigidfiber.com/cdn/shop/files/rigid-fiber-plain-white-paper-straws-in-jar-bulk-for-distributors.jpg?v=1717023276&width=500');"></div>
         <div class="ws-serve-body">
           <h4>Distributors</h4>
           <p>Reliable supply and dedicated support for growing accounts.</p>
@@ -586,7 +586,7 @@
     </div>
     <div class="ws-product-grid">
       <div class="ws-product-card fade-up">
-        <div class="ws-product-photo" style="background-image:url('https://rigidfiber.com/cdn/shop/files/toxin-free-paper-straw-single.jpg?v=1717023134&width=500');"></div>
+        <div class="ws-product-photo" style="background-image:url('https://shop.rigidfiber.com/cdn/shop/files/toxin-free-paper-straw-single.jpg?v=1717023134&width=500');"></div>
         <div class="ws-product-body">
           <h4>Paper Fiber Straw</h4>
           <p class="price">From $9.75 USD</p>
@@ -594,7 +594,7 @@
         </div>
       </div>
       <div class="ws-product-card fade-up">
-        <div class="ws-product-photo" style="background-image:url('https://rigidfiber.com/cdn/shop/files/disposable-paper-knife-for-to-go-restraunt-salmon-citrus-slices.jpg?v=1715663448&width=500');"></div>
+        <div class="ws-product-photo" style="background-image:url('https://shop.rigidfiber.com/cdn/shop/files/disposable-paper-knife-for-to-go-restraunt-salmon-citrus-slices.jpg?v=1715663448&width=500');"></div>
         <div class="ws-product-body">
           <h4>Paper Fiber Knife</h4>
           <p class="price">From $46.00 USD</p>
@@ -602,7 +602,7 @@
         </div>
       </div>
       <div class="ws-product-card fade-up">
-        <div class="ws-product-photo" style="background-image:url('https://rigidfiber.com/cdn/shop/files/spork.png?v=1730677375&width=500');"></div>
+        <div class="ws-product-photo" style="background-image:url('https://shop.rigidfiber.com/cdn/shop/files/spork.png?v=1730677375&width=500');"></div>
         <div class="ws-product-body">
           <h4>Paper Fiber Spork</h4>
           <p class="price">From $24.84 USD</p>
@@ -622,27 +622,28 @@
       <div class="rule"></div>
       <p class="lede">Tell us about your business and we'll follow up with pricing built around your volume.</p>
     </div>
-    <form class="ws-form fade-up" onsubmit="event.preventDefault(); this.querySelector('.ws-submit-btn').textContent='Inquiry Sent';">
+    <form class="ws-form fade-up" method="post" action="https://shop.rigidfiber.com/contact#contact_form" accept-charset="UTF-8">
+      <input type="hidden" name="form_type" value="contact"><input type="hidden" name="utf8" value="✓"><input type="hidden" name="contact[Inquiry type]" value="Wholesale">
       <div class="ws-form-grid">
         <div class="ws-field">
           <label for="ws-business">Business Name</label>
-          <input type="text" id="ws-business" name="business_name" required>
+          <input type="text" id="ws-business" name="contact[Business name]" required>
         </div>
         <div class="ws-field">
           <label for="ws-contact">Contact Name</label>
-          <input type="text" id="ws-contact" name="contact_name" required>
+          <input type="text" id="ws-contact" name="contact[name]" required>
         </div>
         <div class="ws-field">
           <label for="ws-email">Email</label>
-          <input type="email" id="ws-email" name="email" required>
+          <input type="email" id="ws-email" name="contact[email]" required>
         </div>
         <div class="ws-field">
           <label for="ws-phone">Phone</label>
-          <input type="tel" id="ws-phone" name="phone">
+          <input type="tel" id="ws-phone" name="contact[phone]">
         </div>
         <div class="ws-field">
           <label for="ws-type">Business Type</label>
-          <select id="ws-type" name="business_type">
+          <select id="ws-type" name="contact[Business type]">
             <option>Coffeehouse / Café</option>
             <option>Restaurant / Hospitality</option>
             <option>Catering / Events</option>
@@ -653,23 +654,23 @@
         </div>
         <div class="ws-field">
           <label for="ws-quantity">Estimated Monthly Quantity</label>
-          <input type="text" id="ws-quantity" name="monthly_quantity" placeholder="e.g. 5,000 units">
+          <input type="text" id="ws-quantity" name="contact[Monthly quantity]" placeholder="e.g. 5,000 units">
         </div>
         <div class="ws-field full">
           <label>Products Interested In</label>
           <div class="ws-checkbox-row">
-            <label><input type="checkbox" name="products" value="Straw"> Paper Fiber Straw</label>
-            <label><input type="checkbox" name="products" value="Knife"> Paper Fiber Knife</label>
-            <label><input type="checkbox" name="products" value="Spork"> Paper Fiber Spork</label>
+            <label><input type="checkbox" name="contact[Wants Straw]" value="Yes"> Paper Fiber Straw</label>
+            <label><input type="checkbox" name="contact[Wants Knife]" value="Yes"> Paper Fiber Knife</label>
+            <label><input type="checkbox" name="contact[Wants Spork]" value="Yes"> Paper Fiber Spork</label>
           </div>
         </div>
         <div class="ws-field full">
           <label for="ws-location">Delivery Location</label>
-          <input type="text" id="ws-location" name="delivery_location" placeholder="City, State">
+          <input type="text" id="ws-location" name="contact[Delivery location]" placeholder="City, State">
         </div>
         <div class="ws-field full">
           <label for="ws-message">Message</label>
-          <textarea id="ws-message" name="message" placeholder="Tell us more about your business and needs"></textarea>
+          <textarea id="ws-message" name="contact[body]" placeholder="Tell us more about your business and needs"></textarea>
         </div>
       </div>
       <button type="submit" class="btn btn-primary ws-submit-btn" style="width:100%;justify-content:center;">Submit Inquiry</button>
@@ -695,8 +696,9 @@
       <div class="foot-newsletter">
         <h4>Stay Inspired</h4>
         <h3>Sign up for new products, seasonal ideas, and exclusive offers.</h3>
-        <form class="news-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Signed Up'">
-          <input type="email" placeholder="Enter your email" required aria-label="Email address">
+        <form class="news-form" method="post" action="https://shop.rigidfiber.com/contact#contact_form" accept-charset="UTF-8">
+          <input type="hidden" name="form_type" value="customer"><input type="hidden" name="utf8" value="✓"><input type="hidden" name="contact[tags]" value="newsletter">
+          <input type="email" name="contact[email]" placeholder="Enter your email" required aria-label="Email address">
           <button type="submit">Sign Up</button>
         </form>
       </div>
@@ -715,11 +717,11 @@
     </div>
     <div class="foot-bottom">
       <div class="foot-links">
-        <a href="https://rigidfiber.com/collections/all">Shop</a>
+        <a href="https://shop.rigidfiber.com/collections/all">Shop</a>
         <a href="our-story.html">Our Story</a>
         <a href="sustainability.html">Sustainability</a>
-        <a href="https://rigidfiber.com/pages/faqs">FAQ</a>
-        <a href="https://rigidfiber.com/pages/contact">Contact</a>
+        <a href="https://shop.rigidfiber.com/pages/faqs">FAQ</a>
+        <a href="https://shop.rigidfiber.com/pages/contact">Contact</a>
         <a href="wholesale.html">Wholesale</a>
       </div>
       <span>© 2026 Rigid Fiber. All rights reserved.</span>

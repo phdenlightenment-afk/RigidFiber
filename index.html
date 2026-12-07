@@ -378,13 +378,13 @@
       <a href="#contact">Contact</a>
     </div>
     <div class="nav-icons">
-      <a href="https://rigidfiber.com/search" aria-label="Search" style="display:flex;">
+      <a href="https://shop.rigidfiber.com/search" aria-label="Search" style="display:flex;">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
       </a>
-      <a href="https://rigidfiber.com/customer_authentication/redirect?locale=en&region_country=US" aria-label="Log in" style="display:flex;">
+      <a href="https://shop.rigidfiber.com/customer_authentication/redirect?locale=en&region_country=US" aria-label="Log in" style="display:flex;">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
       </a>
-      <a href="https://rigidfiber.com/cart" aria-label="Cart" class="cart-wrap" style="display:flex;">
+      <a href="https://shop.rigidfiber.com/cart" aria-label="Cart" class="cart-wrap" style="display:flex;">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 7h13l-1.5 9h-11z"/><path d="M6 7L5 3H2"/><circle cx="9.5" cy="20" r="1"/><circle cx="16.5" cy="20" r="1"/></svg>
         <span class="cart-count">0</span>
       </a>
@@ -671,8 +671,9 @@
       <div class="foot-newsletter">
         <h4>Stay Inspired</h4>
         <h3>Sign up for new products, seasonal ideas, and exclusive offers.</h3>
-        <form class="news-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Signed Up'">
-          <input type="email" placeholder="Enter your email" required aria-label="Email address">
+        <form class="news-form" method="post" action="https://shop.rigidfiber.com/contact#contact_form" accept-charset="UTF-8">
+          <input type="hidden" name="form_type" value="customer"><input type="hidden" name="utf8" value="✓"><input type="hidden" name="contact[tags]" value="newsletter">
+          <input type="email" name="contact[email]" placeholder="Enter your email" required aria-label="Email address">
           <button type="submit">Sign Up</button>
         </form>
       </div>
@@ -694,7 +695,7 @@
         <a href="#collection">Shop</a>
         <a href="our-story.html">Our Story</a>
         <a href="sustainability.html">Sustainability</a>
-        <a href="#">FAQ</a>
+        <a href="https://shop.rigidfiber.com/pages/faqs">FAQ</a>
         <a href="#contact">Contact</a>
         <a href="wholesale.html">Wholesale</a>
       </div>
